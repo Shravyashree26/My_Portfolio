@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Shravya Gowda — Portfolio
+   Shravya Shree P T — Portfolio
    script.js — modular vanilla JS. Each feature is an IIFE / init function
    so sections can be reused or removed independently.
    ========================================================================== */
@@ -31,7 +31,7 @@ function initLoader() {
   const loaderText = document.getElementById('loaderText');
   if (!loader || !loaderText) return;
 
-  const lines = ['booting environment...', 'connecting to shravya-gowda.dev...', 'ready.'];
+  const lines = ['booting environment...', 'connecting to shravya-Shree P T.dev...', 'ready.'];
   let lineIndex = 0, charIndex = 0;
 
   function typeLine() {

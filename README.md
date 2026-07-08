@@ -1,4 +1,4 @@
-# Shravya Gowda — Developer Portfolio
+# Shravya Shree P T — Developer Portfolio
 
 A premium, dark-themed, glassmorphic portfolio website built with **pure HTML, CSS, and vanilla JavaScript** — no frameworks, no build step.
 
